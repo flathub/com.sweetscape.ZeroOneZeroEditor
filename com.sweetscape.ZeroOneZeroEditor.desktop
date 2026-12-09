@@ -2,7 +2,7 @@
 Categories=Utility;TextEditor;
 Encoding=UTF-8
 Name=010 Editor
-GenericName=A text and hex edtior
+GenericName=A text and hex editor
 Type=Application
 Exec=010editor %f
 Icon=com.sweetscape.ZeroOneZeroEditor
