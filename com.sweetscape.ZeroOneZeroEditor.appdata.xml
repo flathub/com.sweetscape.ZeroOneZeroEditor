@@ -18,20 +18,12 @@
   </description>
   <screenshots>
     <screenshot type="default">
-      <image type="source">https://www.sweetscape.com/screenshots/010EdTemplateWav.GIF</image>
+      <image type="source">https://www.sweetscape.com/screenshots/010EdTemplateWav.png</image>
       <caption>Binary Templates</caption>
     </screenshot>
     <screenshot>
-      <image type="source">https://www.sweetscape.com/graphics/010EdAnalyzeS.GIF</image>
-      <caption>Analysis Tools</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source">https://www.sweetscape.com/screenshots/010EdFindS.GIF</image>
+      <image type="source">https://www.sweetscape.com/screenshots/010EdFindS.png</image>
       <caption>Find and Replace</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source">https://www.sweetscape.com/screenshots/010EdHistogram1.GIF</image>
-      <caption>Histograms</caption>
     </screenshot>
   </screenshots>
   <releases>
