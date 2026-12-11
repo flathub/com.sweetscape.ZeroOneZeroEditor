@@ -18,12 +18,12 @@
   </description>
   <screenshots>
     <screenshot type="default">
-      <image type="source">https://www.sweetscape.com/screenshots/010EdTemplateWav.png</image>
-      <caption>Binary Templates</caption>
+      <image type="source">https://www.sweetscape.com/graphics/010Ed170Hex.png</image>
+      <caption>Hex Editor</caption>
     </screenshot>
     <screenshot>
-      <image type="source">https://www.sweetscape.com/screenshots/010EdFindS.png</image>
-      <caption>Find and Replace</caption>
+      <image type="source">https://www.sweetscape.com/graphics/010Ed170Text.png</image>
+      <caption>Text Editor</caption>
     </screenshot>
   </screenshots>
   <releases>
