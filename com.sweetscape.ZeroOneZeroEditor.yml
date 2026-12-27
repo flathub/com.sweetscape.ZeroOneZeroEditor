@@ -20,6 +20,8 @@ modules:
     build-commands:
       - mkdir -p /app/lib/
       - mv 010editor /app/lib/010editor
+      # Outdated copies, the runtime provides current ones.
+      - rm /app/lib/010editor/lib/libxkbcommon.so.0 /app/lib/010editor/lib/libxkbcommon-x11.so.0
       - chmod -x /app/lib/010editor/Data/010Repository.zip
       - mkdir -p /app/bin
       - ln -s /app/lib/010editor/010editor /app/bin/010editor
