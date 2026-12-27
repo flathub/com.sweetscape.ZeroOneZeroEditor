@@ -22,6 +22,8 @@ modules:
       - mv 010editor /app/lib/010editor
       # Outdated copies, the runtime provides current ones.
       - rm /app/lib/010editor/lib/libxkbcommon.so.0 /app/lib/010editor/lib/libxkbcommon-x11.so.0
+      # Unused, the bundled Qt ships without a TLS backend.
+      - rm /app/lib/010editor/lib/libssl.so.1.1 /app/lib/010editor/lib/libcrypto.so.1.1
       - chmod -x /app/lib/010editor/Data/010Repository.zip
       - mkdir -p /app/bin
       - ln -s /app/lib/010editor/010editor /app/bin/010editor
